@@ -15,3 +15,13 @@ Action Items:
 
 Amy: odd todos
 Aditi: even todos
+
+
+Daily Progress:
+
+12/7:
+- Make Github repo
+- Group members forked the repo
+- Assign tasks
+- Decided on a form of contact (email)
+
