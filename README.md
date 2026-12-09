@@ -25,3 +25,12 @@ Daily Progress:
 - Assign tasks
 - Decided on a form of contact (email)
 
+12/8:
+- Amy did Todo #1
+- Aditi did Todo #2
+
+12/9:
+- Amy did Todo #3
+- Aditi did Todo #4
+- - Amy did Todo #5
+- Aditi did Todo #6
