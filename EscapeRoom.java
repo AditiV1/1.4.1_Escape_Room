@@ -68,8 +68,22 @@ public class EscapeRoom
       /* TODO: get all the commands working */
 	  /* Your code here */
 		
-      //todo #1: keep a running score
-      System.out.println("Score: "+score);    
+      // Task #1: keep a running score
+      System.out.println("Score: "+score);
+
+      // get user command and validate
+      System.out.print("Enter command:");
+      String command = UserInput.getValidInput(validCommands);
+
+      // Task #3: move player one space
+      if (command.equals("right") || command.equals("r")){
+        score += game.movePlayer(m, 0); }
+      else if (command.equals("left") || command.equals("l")) {
+        score += game.movePlayer(-m, 0);}
+      else if (command.equals("up") || command.equals("u")) {
+        score += game.movePlayer(0, -m);}
+      else if (command.equals("down") || command.equals("d")) {
+        score += game.movePlayer(0, m);}
       
     }
 
