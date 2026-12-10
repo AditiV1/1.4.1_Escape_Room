@@ -1,3 +1,6 @@
+/* 1.4.1 EscapeRoom.java
+By: Amy Gao, Aditi Vashist */
+
 /*
 * Problem 1: Escape Room
 * 
@@ -77,13 +80,23 @@ public class EscapeRoom
 
       // Task #3: move player one space
       if (command.equals("right") || command.equals("r")){
-        score += game.movePlayer(m, 0); }
+        score+=game.movePlayer(m,0); }
       else if (command.equals("left") || command.equals("l")) {
-        score += game.movePlayer(-m, 0);}
+        score+=game.movePlayer(-m,0);}
       else if (command.equals("up") || command.equals("u")) {
-        score += game.movePlayer(0, -m);}
+        score+=game.movePlayer(0,-m);}
       else if (command.equals("down") || command.equals("d")) {
-        score += game.movePlayer(0, m);}
+        score+=game.movePlayer(0,m);}
+
+      // Task #5: Jump over a space
+      else if (command.equals("jump") || command.equals("jr")) {
+        score+=game.movePlayer(2*m,0); }
+      else if (command.equals("jumpleft") || command.equals("jl")) {
+        score+=game.movePlayer(-2*m,0); }
+      else if (command.equals("jumpup") || command.equals("ju")) {
+        score+=game.movePlayer(0,-2*m); }
+      else if (command.equals("jumpdown") || command.equals("jd")) {
+        score+=game.movePlayer(0,2*m); }
       
     }
 
