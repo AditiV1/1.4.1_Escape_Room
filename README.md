@@ -13,8 +13,9 @@ Action Items:
 8) Deduct point(s) if the user enters an invalid command
 9) Show a help message with all the valid commands
 
-Amy: odd todos
-Aditi: even todos
+Pair Programming:
+Amy: drive odd todos, navigate even todos
+Aditi: drive even todos, navigate odd todos
 
 
 Daily Progress:
@@ -26,11 +27,11 @@ Daily Progress:
 - Decided on a form of contact (email)
 
 12/8:
-- Amy did Todo #1
-- Aditi did Todo #2
+- Amy lead+finish Todo #1
+- Aditi lead+finish Todo #2
 
 12/9:
-- Amy did Todo #3
-- Aditi did Todo #4
-- - Amy did Todo #5
-- Aditi did Todo #6
+- Amy lead+finish Todo #3
+- Aditi lead+finish Todo #4
+- Amy lead+finish Todo #5
+- Aditi lead+finish Todo #6
