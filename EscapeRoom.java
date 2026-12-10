@@ -67,7 +67,9 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-    
+		
+      //todo #1: keep a running score
+      System.out.println("Score: "+score);    
       
     }
 
