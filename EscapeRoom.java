@@ -78,8 +78,12 @@ public class EscapeRoom
       System.out.print("Enter command:");
       String command = UserInput.getValidInput(validCommands);
 
+		// Task #2: quit the game
+      if (command.equals("quit") || command.equals("q")){
+        game.endGame(); }
+
       // Task #3: move player one space
-      if (command.equals("right") || command.equals("r")){
+      else if (command.equals("right") || command.equals("r")){
         score+=game.movePlayer(m,0); }
       else if (command.equals("left") || command.equals("l")) {
         score+=game.movePlayer(-m,0);}

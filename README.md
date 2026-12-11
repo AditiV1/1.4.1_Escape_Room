@@ -25,6 +25,7 @@ Daily Progress:
 - Group members forked the repo
 - Assign tasks
 - Decided on a form of contact (email)
+- Familiarized with methods listen in PLTW texbook
 
 12/8:
 - Amy lead+finish Todo #1
