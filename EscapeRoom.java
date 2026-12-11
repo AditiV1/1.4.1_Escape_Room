@@ -101,6 +101,11 @@ public class EscapeRoom
         score+=game.movePlayer(0,-2*m); }
       else if (command.equals("jumpdown") || command.equals("jd")) {
         score+=game.movePlayer(0,2*m); }
+
+      // Task #7: Replay
+      else if (command.equals("replay")){
+        System.out.println("steps: " + game.getSteps());
+        score += game.replay(); }
       
     }
 
