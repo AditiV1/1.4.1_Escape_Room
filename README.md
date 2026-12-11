@@ -35,3 +35,9 @@ Daily Progress:
 - Aditi lead+finish Todo #4
 - Amy lead+finish Todo #5
 - Aditi lead+finish Todo #6
+
+12/11:
+- Amy lead+finish Todo #7
+- Aditi lead+finish Todo #8
+- Amy lead+finish Todo #9
+
