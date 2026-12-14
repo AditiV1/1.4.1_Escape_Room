@@ -91,7 +91,21 @@ public class EscapeRoom
         score+=game.movePlayer(0,-m);}
       else if (command.equals("down") || command.equals("d")) {
         score+=game.movePlayer(0,m);}
-
+      
+	  // Task #4: Springs a trap
+      else if (command.equals("t") || command.equals("trap")) {
+        if (game.isTrap(m, 0)) {
+          score += game.springTrap(m, 0);
+        } else if (game.isTrap(-m, 0)) {
+          score += game.springTrap(-m, 0);
+        } else if (game.isTrap(0, m)) {
+          score += game.springTrap(0, m);
+        } else if (game.isTrap(0, -m)) {
+          score += game.springTrap(0, -m);
+        } else {
+          score += game.springTrap(m, 0); // no adjacent trap, applies penalty
+        }
+		  
       // Task #5: Jump over a space
       else if (command.equals("jump") || command.equals("jr")) {
         score+=game.movePlayer(2*m,0); }
@@ -101,7 +115,12 @@ public class EscapeRoom
         score+=game.movePlayer(0,-2*m); }
       else if (command.equals("jumpdown") || command.equals("jd")) {
         score+=game.movePlayer(0,2*m); }
-
+      
+	  // Task #6: Pick up a prize
+      else if (command.equals("pickup") || command.equals("p")) {
+        score += game.pickupPrize();
+      }
+		  
       // Task #7: Replay
       else if (command.equals("replay")){
         System.out.println("steps: "+game.getSteps());
