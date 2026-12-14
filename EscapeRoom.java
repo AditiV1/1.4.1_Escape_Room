@@ -57,14 +57,13 @@ public class EscapeRoom {
         
       // Task #3: move player one space
       else if (command.equals("right") || command.equals("r")) {
-        score += game.movePlayer(m, 0);
-      } else if (command.equals("left") || command.equals("l")) {
-        score += game.movePlayer(-m, 0);
-      } else if (command.equals("up") || command.equals("u")) {
-        score += game.movePlayer(0, -m);
-      } else if (command.equals("down") || command.equals("d")) {
-        score += game.movePlayer(0, m);
-      }
+        score += game.movePlayer(m, 0);}
+      else if (command.equals("left") || command.equals("l")) {
+        score += game.movePlayer(-m, 0);}
+      else if (command.equals("up") || command.equals("u")) {
+        score += game.movePlayer(0, -m);}
+      else if (command.equals("down") || command.equals("d")) {
+        score += game.movePlayer(0, m);}
         
       // Task #4: Springs a trap
       else if (command.equals("t") || command.equals("trap")) {
