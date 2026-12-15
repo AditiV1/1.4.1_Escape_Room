@@ -52,63 +52,60 @@ public class EscapeRoom {
 
       // Task #2: quit the game
       if (command.equals("quit") || command.equals("q")) {
-        play = false;
-      }
+        play = false;}
+      
       // Task #3: move player one space
       else if (command.equals("right") || command.equals("r")) {
-        score += game.movePlayer(m, 0);
-      } else if (command.equals("left") || command.equals("l")) {
-        score += game.movePlayer(-m, 0);
-      } else if (command.equals("up") || command.equals("u")) {
-        score += game.movePlayer(0, -m);
-      } else if (command.equals("down") || command.equals("d")) {
-        score += game.movePlayer(0, m);
-      }
+        score += game.movePlayer(m, 0);}
+      else if (command.equals("left") || command.equals("l")) {
+        score += game.movePlayer(-m, 0);}
+      else if (command.equals("up") || command.equals("u")) {
+        score += game.movePlayer(0, -m);}
+      else if (command.equals("down") || command.equals("d")) {
+        score += game.movePlayer(0, m);}
+      
       // Task #4: Springs a trap
       else if (command.equals("t") || command.equals("trap")) {
         if (game.isTrap(m, 0)) {
-          score += game.springTrap(m, 0);
-        } else if (game.isTrap(-m, 0)) {
-          score += game.springTrap(-m, 0);
-        } else if (game.isTrap(0, m)) {
-          score += game.springTrap(0, m);
-        } else if (game.isTrap(0, -m)) {
-          score += game.springTrap(0, -m);
-        } else {
-          score += game.springTrap(m, 0); // no adjacent trap, applies penalty
-        }
-      }
+          score += game.springTrap(m, 0);}
+        else if (game.isTrap(-m, 0)) {
+          score += game.springTrap(-m, 0);}
+        else if (game.isTrap(0, m)) {
+          score += game.springTrap(0, m);}
+        else if (game.isTrap(0, -m)) {
+          score += game.springTrap(0, -m);}
+        else {
+          score += game.springTrap(m, 0);}}
+        
       // Task #5: Jump over a space
       else if (command.equals("jump") || command.equals("jr")) {
-        score += game.movePlayer(2 * m, 0);
-      } else if (command.equals("jumpleft") || command.equals("jl")) {
-        score += game.movePlayer(-2 * m, 0);
-      } else if (command.equals("jumpup") || command.equals("ju")) {
-        score += game.movePlayer(0, -2 * m);
-      } else if (command.equals("jumpdown") || command.equals("jd")) {
-        score += game.movePlayer(0, 2 * m);
-      }
+        score += game.movePlayer(2 * m, 0);}
+      else if (command.equals("jumpleft") || command.equals("jl")) {
+        score += game.movePlayer(-2 * m, 0);}
+      else if (command.equals("jumpup") || command.equals("ju")) {
+        score += game.movePlayer(0, -2 * m);}
+      else if (command.equals("jumpdown") || command.equals("jd")) {
+        score += game.movePlayer(0, 2 * m);}
+      
       // Task #6: Pick up a prize
       else if (command.equals("pickup") || command.equals("p")) {
-        score += game.pickupPrize();
-      }
+        score += game.pickupPrize();}
+      
       // Task #7: Replay
       else if (command.equals("replay")) {
         System.out.println("steps: " + game.getSteps());
-        score += game.replay();
-      }
+        score += game.replay();}
+      
       // Task #9: Show a help message with all the valid commands
       else if (command.equals("help") || command.equals("?")) {
         System.out.println("Valid commands:");
         for (String a : validCommands) {
-          System.out.println(a);
-        }
-      }
+          System.out.println(a);}}
+        
       // Task #8: invalid command
       else {
         score -= 10;
-        System.out.println("Invalid command entered" + "\n" + score);
-      }
+        System.out.println("Invalid command entered");}
     }
 
     score += game.endGame();
