@@ -51,6 +51,8 @@ Daily Progress:
 Challenges:
 
 
+<img width="287" height="287" alt="image" src="https://github.com/user-attachments/assets/d1a4ad5e-6c90-42f6-bfbb-5921c9c01fe3" />
+
 Status Tracking:
 Task    Start Date    Finish Date
 #1        12/7          12/8
@@ -62,4 +64,4 @@ Task    Start Date    Finish Date
 #7        12/9          12/11
 #8        12/10         12/11
 #9        12/10         12/11
-video     12/11         12/11
+video     12/14         12/14
