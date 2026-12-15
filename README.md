@@ -15,6 +15,7 @@ Action Items:
 
 Pair Programming:
 Amy: drive odd todos, navigate even todos
+
 Aditi: drive even todos, navigate odd todos
 
 
