@@ -14,6 +14,7 @@ Action Items:
 9) Show a help message with all the valid commands
 
 Pair Programming:
+
 Amy: drive odd todos, navigate even todos
 
 Aditi: drive even todos, navigate odd todos
@@ -48,8 +49,11 @@ Daily Progress:
 
 12/15:
 - submission process
+- check with rubric for missing requirements
 
 Challenges:
+1) When we pulled commits to the main tab, some of the code can't be merged. Later we realized that our two vscode uses different number of indexes. This caused formatting errors in Github.
+2) We used different variable names in our functions. This caused a big bug in the code and took us a long time to figure out. At last, we were able to change the variable names to match throughout the code.
 
 
 <img width="287" height="287" alt="image" src="https://github.com/user-attachments/assets/d1a4ad5e-6c90-42f6-bfbb-5921c9c01fe3" />
